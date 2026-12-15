@@ -21,7 +21,7 @@ A one-page 3D showroom for seven cars. You open the building, walk from bay to b
 | File | What you get |
 |---|---|
 | 🧩 **[prompts.md](prompts.md)** | 17 short prompts for an AI coding agent, one for each part of the page, in the order to paste them |
-| ⚙️ **[pseudocode.md](pseudocode.md)** | The logic behind 59 moving parts, in plain steps |
+| ⚙️ **[pseudocode.md](pseudocode.md)** | The logic behind 18 moving parts, in short plain steps |
 | 📖 **[how-we-made.md](how-we-made.md)** | The whole story: decisions, design, models, speed, phones, testing |
 | 🖼️ **[screenshots](screenshots)** | 17 screens in full size |
 
@@ -62,7 +62,7 @@ A one-page 3D showroom for seven cars. You open the building, walk from bay to b
 
 A small logo drives up and parks in the header. Click the building: the cars pull away, the front wall turns blade by blade and folds aside, and you walk in while the cars race back into their bays. Scroll or swipe from car to car. Behind each one a wall of light opens in the colour of its paint, and its horsepower rolls up on a mileage counter.
 
-<sub>Build it: [prompt 3](prompts.md#3-preloader-the-logo-that-parks-in-the-bar), [6](prompts.md#6-showroom-outside-and-the-opening), [7](prompts.md#7-showroom-walking-the-hall) · How it works: [pseudocode 20](pseudocode.md#20-front-wall-blades-that-turn-and-fold-away), [23](pseudocode.md#23-walking-the-hall), [25](pseudocode.md#25-light-walls)</sub>
+<sub>Build it: [prompt 3](prompts.md#3-preloader-the-logo-that-parks-in-the-bar), [6](prompts.md#6-showroom-outside-and-the-opening), [7](prompts.md#7-showroom-walking-the-hall) · How it works: [pseudocode 4](pseudocode.md#4-the-logo-that-parks-in-the-header), [8](pseudocode.md#8-the-front-wall-opens), [9](pseudocode.md#9-walking-the-hall), [10](pseudocode.md#10-the-light-wall-behind-each-car)</sub>
 
 <br>
 
@@ -78,7 +78,7 @@ Any car rolls out of its bay. Drag to turn it, zoom, or pick a view: Three quart
 
 **Every car can wear any colour.** The model's paint picture holds only the shading, and the colour is multiplied over it. The colour you pick follows the car through the rest of the page.
 
-<sub>Build it: [prompt 5](prompts.md#5-car-models-you-can-repaint), [8](prompts.md#8-one-car-up-close) · How it works: [pseudocode 15](pseudocode.md#15-repainting-colour-over-a-shading-picture), [30](pseudocode.md#30-walking-round-one-car), [31](pseudocode.md#31-views-drag-and-zoom)</sub>
+<sub>Build it: [prompt 5](prompts.md#5-car-models-you-can-repaint), [8](prompts.md#8-one-car-up-close) · How it works: [pseudocode 6](pseudocode.md#6-repaint-over-a-shading-picture), [11](pseudocode.md#11-walking-round-one-car)</sub>
 
 <br>
 
@@ -88,7 +88,7 @@ Any car rolls out of its bay. Drag to turn it, zoom, or pick a view: Three quart
 
 Five red lamps, then all seven leave together. Each car runs by its maker's own 0 to 100 time, in real seconds, from 2.3 s for the Chiron to 4.5 s for the M2.
 
-<sub>Build it: [prompt 9](prompts.md#9-0-to-100) · How it works: [pseudocode 32](pseudocode.md#32-0-to-100-one-curve-for-seven-cars), [35](pseudocode.md#35-0-to-100-fitting-the-strip-to-the-screen)</sub>
+<sub>Build it: [prompt 9](prompts.md#9-0-to-100) · How it works: [pseudocode 12](pseudocode.md#12-0-to-100-on-one-curve)</sub>
 
 <br>
 
@@ -100,7 +100,7 @@ Five red lamps, then all seven leave together. Each car runs by its maker's own 
 
 Smoke flows round a car you cannot see yet, until a front of light paints it in. Scroll for the next of four cars, steer a plume with the cursor, or show the air pressure on the body. The smoke follows a flow simulation run beforehand on each car's own model.
 
-<sub>Build it: [prompt 10](prompts.md#10-wind-tunnel) · How it works: [pseudocode 36](pseudocode.md#36-wind-tunnel-making-the-air-offline), [38](pseudocode.md#38-wind-tunnel-tracing-a-thread-of-smoke), [41](pseudocode.md#41-wind-tunnel-pressure-colours)</sub>
+<sub>Build it: [prompt 10](prompts.md#10-wind-tunnel) · How it works: [pseudocode 13](pseudocode.md#13-smoke-from-baked-air)</sub>
 
 <br>
 
@@ -112,7 +112,7 @@ Smoke flows round a car you cannot see yet, until a front of light paints it in.
 
 Fourteen stunt photos on cards along a road without an end. Throw them and they slide like the cars in them: tails swing out, tyres smoke and leave marks, and the room takes the colour of the middle photo. Any card opens over the whole screen, with depth and drifting smoke.
 
-<sub>Build it: [prompt 11](prompts.md#11-stunts) · How it works: [pseudocode 45](pseudocode.md#45-stunts-the-tail-swing), [49](pseudocode.md#49-stunts-depth-and-moving-smoke-in-a-photo)</sub>
+<sub>Build it: [prompt 11](prompts.md#11-stunts) · How it works: [pseudocode 14](pseudocode.md#14-throwing-the-cards)</sub>
 
 <br>
 
@@ -122,7 +122,7 @@ Fourteen stunt photos on cards along a road without an end. Throw them and they 
 
 A rev counter as wide as the screen, with seven short films for its scale. Scrolling lifts the needle, and the film under it opens like a fan. Seven films, but never more than two videos playing.
 
-<sub>Build it: [prompt 12](prompts.md#12-films) · How it works: [pseudocode 51](pseudocode.md#51-the-needle), [53](pseudocode.md#53-one-sheet-for-all-closed-films)</sub>
+<sub>Build it: [prompt 12](prompts.md#12-films) · How it works: [pseudocode 15](pseudocode.md#15-films-the-needle-and-one-sheet)</sub>
 
 <br>
 
@@ -134,7 +134,7 @@ A rev counter as wide as the screen, with seven short films for its scale. Scrol
 
 The seven cars in a car park, seen from above. Scrolling is the time of day: the sun sets, then each car lights up its own name. Click a car to see it up close.
 
-<sub>Build it: [prompt 13](prompts.md#13-all-seven) · How it works: [pseudocode 54](pseudocode.md#54-a-window-on-the-ground), [55](pseudocode.md#55-sun-and-lamps-from-the-scroll)</sub>
+<sub>Build it: [prompt 13](prompts.md#13-all-seven) · How it works: [pseudocode 16](pseudocode.md#16-day-to-night-from-the-scroll)</sub>
 
 <br>
 
@@ -146,7 +146,7 @@ The seven cars in a car park, seen from above. Scrolling is the time of day: the
 
 Pick a car and the whole stage takes its colour. Choose a paint, a name and a day, and the pass prints, the stub tears off and the car drives away. It is a demo: nothing is sent or saved.
 
-<sub>Build it: [prompt 14](prompts.md#14-book-a-drive) · How it works: [pseudocode 56](pseudocode.md#56-the-wall), [57](pseudocode.md#57-making-the-pass)</sub>
+<sub>Build it: [prompt 14](prompts.md#14-book-a-drive) · How it works: [pseudocode 17](pseudocode.md#17-making-the-pass)</sub>
 
 <br>
 
@@ -156,7 +156,7 @@ Pick a car and the whole stage takes its colour. Choose a paint, a name and a da
 
 The name as seven loose letters in a dark hall. Press anywhere and the car drives there, and whatever it hits falls over. The credits are also the list of cars you can drive.
 
-<sub>Build it: [prompt 15](prompts.md#15-the-end) · How it works: [pseudocode 58](pseudocode.md#58-driving-to-a-point), [59](pseudocode.md#59-letters-that-fall-over)</sub>
+<sub>Build it: [prompt 15](prompts.md#15-the-end) · How it works: [pseudocode 18](pseudocode.md#18-the-car-and-the-letters)</sub>
 
 ---
 
